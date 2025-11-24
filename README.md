@@ -1,3 +1,3 @@
 # gamevault
 
-A new Flutter project.
+GameVault es una aplicación Flutter para la gestión de videojuegos que organiza el proyecto en carpetas claras (screens/ y widgets/), utiliza Material 3 para el tema global y ofrece una pantalla principal con pestañas para juegos, favoritos y categorías, un Drawer lateral reutilizable, un botón flotante de acción para añadir nuevos títulos, un grid de juegos con información básica y una lista de categorías con íconos; el proyecto se puede clonar desde GitHub, instalar con flutter pub get y ejecutar con flutter run, y en próximas fases se añadirá un formulario para registrar juegos, navegación entre pantallas con paso de datos y persistencia de información, todo bajo una estructura modular y profesional que facilita el mantenimiento y la reutilización del código.
